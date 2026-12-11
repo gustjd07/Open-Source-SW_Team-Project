@@ -33,3 +33,22 @@
   - 실시간 인체 관절(Landmark) 추출 및 사잇각 연산 (`pose_core/angle_utils.py`)
   - 푸시업·스쿼트 가동 범위(ROM) 분석 및 자동 횟수 카운팅 (`pose_core/exercise_counter.py`)
   - 몸통 일직선 정렬 이탈 경고 및 진행률 게이지 시각화 (`pose_core/visualizer.py`)
+
+## 202634130 장수혁 - FaceShield
+- GitHub ID: jhsh3103-hub
+- 프로젝트 주제: OpenCV 기반 얼굴 자동 모자이크 및 개인정보 보호 프로그램
+- 프로젝트 위치: `JangSuHyeok`
+- 주요 기능:
+  - 이미지 속 사람의 얼굴 자동 검출
+  - 얼굴 모자이크 및 블러 처리
+  - 처리 강도 실시간 조절
+  - 원본 이미지와 처리 결과 비교
+  - 결과 이미지 저장 및 한글 파일 경로 지원
+  - 자동 테스트를 통한 기능 검증
+
+### 기술 스택
+- Python
+- OpenCV
+- NumPy
+- Tkinter
+- Unittest
