@@ -3,6 +3,9 @@
 ## 프로젝트 소개
 팀원들이 각각 독립적인 오픈소스 소프트웨어를 개발하고 하나의 GitHub Repository에 업로드하는 프로젝트입니다.
 
+## 실행 방법
+각 팀원의 프로젝트 폴더 안에 있는 README.md를 참고하세요.
+
 ## 팀 프로젝트 목록 (개인)
 
 ## 202634125 윤현성(조장) - Smart Traffic Flow Analyzer
@@ -16,16 +19,11 @@
   - 교통 데이터 시각화
   - CSV 데이터 업로드 및 다운로드
 
-## 기술 스택
+### 기술 스택
 - Python
 - Streamlit
 - Pandas
 - Plotly
-
-## 실행 방법
-각 팀원의 프로젝트 폴더 안에 있는 README.md를 참고하세요.
-
----
 
 ## 202634088 강승현 - Workout Pose Counter
 - GitHub ID: kshkds484070-ship-it
