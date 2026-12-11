@@ -52,3 +52,10 @@
 - NumPy
 - Tkinter
 - Unittest
+
+
+## 김대훈 - 피드클럽
+
+- GitHub ID: Daehoon05
+- 프로젝트 위치: [kimdaehoon/feed-club](kimdaehoon/feed-club)
+- 가상 SNS에 글을 올려 팬들의 댓글을 보고, 같은 주제로 다른 크리에이터와 대결하는 게임입니다.
