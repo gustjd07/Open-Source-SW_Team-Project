@@ -5,7 +5,7 @@
 
 ## 팀 프로젝트 (개인)
 
-### 202634125 윤현성 - Smart Traffic Flow Analyzer
+### 202634125 윤현성(조장) - Smart Traffic Flow Analyzer
 - 프로젝트 주제: 스마트시티 도시 교통 분석
 - 프로젝트 위치: `yunhyeonseong/smart-traffic-flow-analyzer`
 - 주요 기능:
