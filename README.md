@@ -23,3 +23,14 @@
 
 ## 실행 방법
 각 팀원의 프로젝트 폴더 안에 있는 README.md를 참고하세요.
+
+---
+
+## 202634088 강승현 - Workout Pose Counter
+- GitHub ID: kshkds484070-ship-it
+- 프로젝트 주제: OpenCV 및 MediaPipe 기반 실시간 운동 자세 교정 및 카운터
+- 프로젝트 위치: `kangseunghyun/workout-pose-counter`
+- 주요 기능:
+  - 실시간 인체 관절(Landmark) 추출 및 사잇각 연산 (`pose_core/angle_utils.py`)
+  - 푸시업·스쿼트 가동 범위(ROM) 분석 및 자동 횟수 카운팅 (`pose_core/exercise_counter.py`)
+  - 몸통 일직선 정렬 이탈 경고 및 진행률 게이지 시각화 (`pose_core/visualizer.py`)
