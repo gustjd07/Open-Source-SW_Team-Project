@@ -6,7 +6,7 @@
 ## 실행 방법
 각 팀원의 프로젝트 폴더 안에 있는 README.md를 참고하세요.
 
-## 팀 프로젝트 목록 (개인)
+# 팀 프로젝트 목록 (개인)
 
 ## 202634125 윤현성(조장) - Smart Traffic Flow Analyzer
 - GitHub ID: gustjd07
