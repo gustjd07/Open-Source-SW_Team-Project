@@ -1,0 +1,31 @@
+{
+  "width": 420,
+  "height": 232,
+  "aspect_ratio": 1.81,
+  "brightness": 22.84,
+  "contrast": 32.32,
+  "saturation": 10.15,
+  "sharpness": 2713.21,
+  "palette": [
+    {
+      "hex": "#2C2C2E",
+      "share_pct": 61.03
+    },
+    {
+      "hex": "#4E4C4E",
+      "share_pct": 18.52
+    },
+    {
+      "hex": "#070B16",
+      "share_pct": 10.23
+    },
+    {
+      "hex": "#887177",
+      "share_pct": 7.72
+    },
+    {
+      "hex": "#F4F5F5",
+      "share_pct": 2.49
+    }
+  ]
+}

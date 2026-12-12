@@ -71,3 +71,20 @@
 - Canvas API
 - Web Storage API (`localStorage`)
 - Chart.js 4.4.1
+
+## 202634121 유명진 - Thumbnail Analyzer
+
+- GitHub ID: msong2486-collab
+- 프로젝트 주제: OpenCV 기반 유튜브 썸네일 이미지 분석기
+- 프로젝트 위치: `yumyeongjin/thumbnail_analyzer`
+- 주요 기능:
+  - 이미지 밝기, 대비, 채도, 선명도 분석
+  - 대표 색상 추출
+  - 이미지 해상도 및 비율 확인
+  - 분석 결과 PNG 및 JSON 저장
+
+### 기술 스택
+- Python
+- OpenCV
+- NumPy
+- Tkinter
