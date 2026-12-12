@@ -53,9 +53,21 @@
 - Tkinter
 - Unittest
 
-
-## 김대훈 - 피드클럽
-
+## 202634094 김대훈 - Feedclub (피드클럽)
 - GitHub ID: Daehoon05
-- 프로젝트 위치: [kimdaehoon/feed-club](kimdaehoon/feed-club)
-- 가상 SNS에 글을 올려 팬들의 댓글을 보고, 같은 주제로 다른 크리에이터와 대결하는 게임입니다.
+- 프로젝트 주제: 가상 SNS에서 게시물을 작성하고 팔로워를 늘려 가는 인플루언서 시뮬레이션 게임
+- 프로젝트 위치: [`kimdaehoon/feed-club`](kimdaehoon/feed-club)
+- 주요 기능:
+  - 사진을 첨부하거나 기본 포스터를 활용한 게시물 작성
+  - 게시물의 주제와 질문에 따른 가상 팬의 댓글 표시
+  - 카페, 게임, 패션을 주제로 한 크리에이터 대결
+  - 게시물별 좋아요 수와 누적 팔로워 수, 대결 승률 시각화
+  - 게시물과 대결 기록 저장
+
+### 기술 스택
+- HTML5
+- CSS3
+- JavaScript
+- Canvas API
+- Web Storage API (`localStorage`)
+- Chart.js 4.4.1
