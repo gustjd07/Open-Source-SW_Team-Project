@@ -131,9 +131,9 @@ smart-traffic-flow-analyzer/
 
 ## 12. 라이선스
 
-MIT License. 수업 프로젝트의 학습 및 개선을 위해 자유롭게 수정·배포할 수 있습니다.
+MIT License.
 
-## Windows troubleshooting
+### Windows troubleshooting
 
 - This project requires Python 3.11 or newer.
 - If `run_windows.bat` cannot locate Python, install Python 3.11+ and enable the installer option to add Python to PATH.
